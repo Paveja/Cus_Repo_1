@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "start": "npm run preview",
+  "port": 4200,
+  "install": [
+    { "name": "dependencies", "check": "test -d node_modules", "run": "npm install" }
+  ],
+  "build": [
+    { "name": "production build", "run": "npm run build" }
+  ]
+}
