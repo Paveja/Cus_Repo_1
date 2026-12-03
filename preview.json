@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "start": "npm run start",
+  "port": 4173,
+  "build": [
+    { "name": "production build", "run": "npm run build" }
+  ]
+}
