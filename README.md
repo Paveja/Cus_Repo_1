@@ -1,37 +1,18 @@
 # Health server
 
-A dependency-free Node.js HTTP server with a health endpoint.
+Dependency-free Node.js server with `GET /health`.
 
-## Requirements
-
-- Node.js 18 or newer
-
-## Usage
+Requires Node.js 18+.
 
 ```sh
-npm start
-```
-
-The server listens on port `3000` by default. Set `PORT` to use another port:
-
-```sh
-PORT=8080 npm start
-```
-
-Check the health endpoint:
-
-```sh
+npm start                 # listens on port 3000
+PORT=8080 npm start       # use a different port
 curl http://localhost:3000/health
+npm test
 ```
 
-Expected response:
+Health response:
 
 ```json
 {"status":"ok"}
-```
-
-## Tests
-
-```sh
-npm test
 ```
