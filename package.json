@@ -1,0 +1,14 @@
+{
+  "name": "health-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Node.js server with a health endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
