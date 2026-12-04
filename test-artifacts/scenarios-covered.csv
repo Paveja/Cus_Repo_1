@@ -1,0 +1,8 @@
+ID,Scenario,Expected Result,Observed Result,Status
+S01,Initial load,Initial count is 0,Initial count is 0,PASS
+S02,Single increment,Count becomes 1 after one increment,Count is 1,PASS
+S03,Repeated increment,Count becomes 3 after three total increments,Count is 3,PASS
+S04,Negative count,Count can go below zero to -2,Count is -2,PASS
+S05,Reset from negative,Reset returns the count to 0,Count is 0,PASS
+S06,Reset after non-zero value,Reset works after a non-zero value,Count is 0,PASS
+S07,Action controls available,Three counter action buttons are available,Found 3 buttons,PASS
