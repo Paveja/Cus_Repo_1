@@ -1,0 +1,7 @@
+Scenario ID,Scenario,Expected Result,Observed Result,Status,Evidence
+initial-state,Open counter application,Count displays 0,Count displays 0,PASS,counter-initial-desktop.png
+increment-three-times,Click Increment three times,Count becomes 3,Count becomes 3,PASS,counter-positive.jpeg; counter-positive.jpg
+decrement-below-zero,Click Decrement five times after reaching 3,Count becomes -2,Count becomes -2,PASS,counter-positive.jpeg
+reset,Click Reset after a negative count,Count returns to 0,Count returns to 0,PASS,counter-final-desktop.png
+keyboard-activation,Focus Increment and press Enter,Count becomes 1,Count becomes 1,PASS,counter-live-run.webm
+mobile-layout,Open at 375px viewport,No horizontal page overflow,No horizontal overflow,PASS,counter-mobile.png

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "initial-state",
+    "expected": "Count displays 0",
+    "observed": "Count displays 0",
+    "status": "PASS"
+  },
+  {
+    "id": "increment-three-times",
+    "expected": "Count becomes 3",
+    "observed": "Count becomes 3",
+    "status": "PASS"
+  },
+  {
+    "id": "decrement-below-zero",
+    "expected": "Count becomes -2",
+    "observed": "Count becomes -2",
+    "status": "PASS"
+  },
+  {
+    "id": "reset",
+    "expected": "Count returns to 0",
+    "observed": "Count returns to 0",
+    "status": "PASS"
+  },
+  {
+    "id": "keyboard-activation",
+    "expected": "Enter activates Increment and count becomes 1",
+    "observed": "Count becomes 1",
+    "status": "PASS"
+  },
+  {
+    "id": "mobile-layout",
+    "expected": "No horizontal page overflow at 375px",
+    "observed": "No horizontal overflow",
+    "status": "PASS"
+  }
+]
