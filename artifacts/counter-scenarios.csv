@@ -1,0 +1,7 @@
+ID,Scenario,Expected,Actual,Status
+"C01","Initial count is zero","0","0","PASS"
+"C02","Increment once","1","1","PASS"
+"C03","Increment twice","2","2","PASS"
+"C04","Decrement from two","1","1","PASS"
+"C05","Decrement below zero","-1","-1","PASS"
+"C06","Reset returns to zero","0","0","PASS"
