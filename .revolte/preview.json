@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "start": "npm run preview -- --host 0.0.0.0 --port 4273",
+  "port": 4273,
+  "build": [
+    {
+      "name": "Build React app",
+      "run": "npm run build"
+    }
+  ]
+}
