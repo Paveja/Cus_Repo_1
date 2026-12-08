@@ -22,4 +22,4 @@ createServer(async (request, response) => {
     response.writeHead(200, { 'Content-Type': types[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache', 'X-Content-Type-Options': 'nosniff' });
     response.end(request.method === 'HEAD' ? undefined : content);
   } catch { response.writeHead(404).end(); }
-}).listen(port, '127.0.0.1', () => console.log(`Concept store listening on http://127.0.0.1:${port} (${root})`));
+}).listen(port, '0.0.0.0', () => console.log(`Concept store listening on http://0.0.0.0:${port} (${root})`));
