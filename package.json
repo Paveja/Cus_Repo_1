@@ -1,0 +1,14 @@
+{
+  "name": "timepiece-editorial-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node --check app.js && node --check catalog.js && node --check server.js && node --check build.js",
+    "test": "node --test",
+    "build": "node build.js"
+  }
+}
