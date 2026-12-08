@@ -1,4 +1,11 @@
 {
-  "startCommand": "npm start",
-  "port": 3000
+  "version": 2,
+  "start": "npm start",
+  "port": 4200,
+  "build": [
+    {
+      "name": "Build static site",
+      "run": "npm run build"
+    }
+  ]
 }
