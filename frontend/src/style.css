@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-cream text-ink antialiased; }
+  h1 { @apply text-3xl sm:text-4xl font-bold tracking-tight; }
+  h2 { @apply text-2xl font-bold tracking-tight; }
+  h3 { @apply text-lg font-bold; }
+  a { @apply hover:text-sea; }
+  :focus-visible { outline: 3px solid #007f76; outline-offset: 3px; }
+}
+@layer components {
+  .container-main { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .card { @apply rounded-2xl border border-line bg-white p-5 sm:p-7 shadow-sm; }
+  .button { @apply inline-flex min-h-11 items-center justify-center rounded-lg px-5 py-2 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .button-primary { @apply bg-sea text-white hover:bg-ink hover:text-white; }
+  .button-secondary { @apply border border-line bg-white text-ink hover:border-sea hover:text-sea; }
+  .button-danger { @apply bg-red-800 text-white hover:bg-red-950 hover:text-white; }
+  .text-link { @apply font-semibold text-sea underline underline-offset-4 hover:text-ink; }
+  .label { @apply mb-2 block text-sm font-semibold text-ink; }
+  .input { @apply block min-h-11 w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-ink placeholder:text-muted; }
+  .field-error { @apply mt-1 text-sm text-red-800; }
+  .notice { @apply rounded-lg border border-red-300 bg-red-50 p-4 text-sm text-red-900; }
+  .badge { @apply inline-block rounded-full bg-pale px-3 py-1 text-xs font-bold uppercase tracking-wider text-ink; }
+  .table-wrap { @apply w-full overflow-x-auto; }
+  .data-table { @apply w-full min-w-[550px] text-left text-sm; }
+  .data-table th { @apply border-b border-line py-3 pr-5 text-muted; }
+  .data-table td { @apply border-b border-line py-4 pr-5 align-top; }
+}
