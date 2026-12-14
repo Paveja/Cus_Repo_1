@@ -1,0 +1,10 @@
+{
+  "name": "lumen-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server ${PORT:-3000} --bind 0.0.0.0",
+    "build": "test -f index.html && test -f styles.css && test -f script.js",
+    "test": "node --check script.js"
+  }
+}
