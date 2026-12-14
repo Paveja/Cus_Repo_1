@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "start": "python3 -m http.server $PORT --bind 0.0.0.0",
+  "port": 4173,
+  "build": [
+    {
+      "name": "Validate static files",
+      "run": "test -f index.html && test -f styles.css && test -f script.js"
+    }
+  ]
+}
